@@ -1,0 +1,40 @@
+If you want to include text "as is" like the one you are just reading
+all you need to is use the PRE tag. This will allow you to display
+text exactly as you type it.  It will give you a line break wherever
+you press Enter, like here....
+This is very useful for pre-formatted text like tables, etc. For example:
+WORK EXPERIENCE
+BANKING ANALYST
+RJ Savings and Trust
+Dec 2016- Dec 2019
+Managed 100 investors’ due diligence processes and coordinated with international operations managers when required.
+Performed financial risk assessments and studied banking and financial market trends to prepare activity and progress reports to management.
+Navigated marketing activities by reaching out to 150+ VC and lead 5% prospects.
+Key achievement
+Conducted valuation report on $20 million swaps deal for a tech company which resulted in 35% rise in corporate earnings.
+ASSOCIATE BANKER
+Merriweather Bank
+Sept 2015-Dec 2016
+Reviewed and processed credit and loan applications according to best practices and law.
+Supported identifying potential sales opportunities to new business clients.
+Handling daily reconcilement of payments as well as maintaining incoming and outgoing cash records.
+Key Achievement
+Earned Customer Service Award twice for excellence and professionalism in banking customer service.
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+EDUCATION
+2011-2014, B.A. in Economics
+University of South Dakota
+President of the student finance club for 1 year.
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+SKILLS
+Ability to work under pressure
+Financial planning
+Risk assessment
+Customer service
+Problem solving
+Technical skills
+Interpersonal skills
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+CERTIFICATIONS
+Certified Financial Planner (CFP)
+Certified Financial Analyst (CFA)

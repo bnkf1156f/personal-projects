@@ -1,0 +1,14 @@
+100 tie-dye-shirt 20.90 B
+101 anatolia-3pcsuit 250 C
+102 erwin-shirt 150.2 A
+103 Fade-away-jeans 56.32 A
+104 Denim-Jacket 45.25 C
+105 Red-rose-jumpsuit 250.32 A
+106 Shankai-bag 36.21 B
+107 JB-Foral-Shirt 36.21 C
+108 Demand-Body-Spray 35.9 B
+109 Desman-Full-Suit 259.32 A
+110 Winter-Formal-Suit 105.7 B
+111 Jalandra-Trek-Suit 100.3 A
+112 Suit-with-jewels 20.0 C
+

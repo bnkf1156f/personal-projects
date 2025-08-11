@@ -1,0 +1,34 @@
+10 pts => bf: 4.2ms
+	  jarvis: 2.0ms
+	  graham: 1.6ms
+	  quick: 2.0ms
+	  monotone: 2.0ms 
+
+20pts=>
+	bf:8.1ms
+	jarvis: 3.0ms
+	graham: 2.7ms
+	quick: 1.6ms
+	monotone: 2.4ms
+
+30pts=>
+	bf:8.3ms
+	jarvis: 3.5ms
+	graham: 2.8ms
+	quick: 3.0ms
+	monotone: 2.7ms
+
+50pts=>
+	bf:19.8ms
+	jarvis: 3.1ms
+	graham: 2.2ms
+	quick: 5.4ms
+	monotone: 4.0ms
+
+100pts=>
+	bf: 106.0ms
+	jarvis: 4.3ms
+	graham: 3.8ms
+	quick: 4.3ms
+	monotone: 4.1ms
+

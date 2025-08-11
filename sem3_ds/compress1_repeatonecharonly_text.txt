@@ -1,0 +1,5 @@
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+Hello this is huzaifa, sanjana, virkha kumari.
+We have made the group project to analyze the difference between huffman encoding
+and lzw compression. We have selected 3 different files to analyze the difference.

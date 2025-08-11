@@ -1,0 +1,10 @@
+       cc                                                            cc
+      c  c                           COMPARE                        c  c                                           
+     c    c                                                        c    c
+cccccccccccccccccc                     -N-                   cccccccccccccccccc
+c     . .        c                                           c      . .       c
+c      .         c                   DECIDE                  c       .        c
+c                c                                           c                c
+cccccccccccccccccc                                           cccccccccccccccccc
+
+GIVE US A CHANCE!
